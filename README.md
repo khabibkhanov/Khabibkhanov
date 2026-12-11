@@ -1,4 +1,4 @@
-# Hamidulloh Khabibkhanov
+# Hamidulloh Habibxonov
 
 Software Engineer at [iQuariX](https://iquarix.uz) - a fleet management platform
 (GPS tracking, fuel control, video, telematics). 5 years of building backend systems and web products.
