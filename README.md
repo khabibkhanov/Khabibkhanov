@@ -1,6 +1,6 @@
 # Hamidulloh Khabibkhanov
 
-Software Engineer, Tech Lead at [iQuariX](https://iquarix.uz) - a fleet management platform
+Software Engineer at [iQuariX](https://iquarix.uz) - a fleet management platform
 (GPS tracking, fuel control, video, telematics). 5 years of building backend systems and web products.
 
 **Focus:** backend and systems engineering, IoT/telematics, real-time data.
